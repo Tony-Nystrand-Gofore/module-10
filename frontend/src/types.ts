@@ -13,3 +13,17 @@ export interface Category {
   monthly_limit: number;
   spent_this_month: number;
 }
+
+export interface ReportEntry {
+  categoryId: number;
+  categoryName: string;
+  monthlyLimit: number;
+  spent: number;
+  remaining: number;
+}
+
+export interface MonthlySummary {
+  month: string;
+  entries: ReportEntry[];
+  totalSpent: number;
+}

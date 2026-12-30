@@ -3,6 +3,7 @@ import { Header } from './components/Header';
 import { ExpenseList } from './components/ExpenseList';
 import { AddExpenseForm } from './components/AddExpenseForm';
 import { BudgetDashboard } from './components/BudgetDashboard';
+import { ReportView } from './components/ReportView';
 import { Category, Expense } from './types';
 
 export default function App() {
@@ -43,6 +44,7 @@ export default function App() {
         onCategoryDeleted={handleExpenseMutation}
       />
       <AddExpenseForm onAdd={handleExpenseMutation} categories={categories} />
+      <ReportView expenses={expenses} categories={categories} />
       <h2 style={{ fontSize: '1rem', marginBottom: '0.75rem' }}>Expenses</h2>
       <ExpenseList expenses={expenses} onDelete={deleteExpense} categories={categories} onUpdate={handleExpenseMutation} />
     </div>
